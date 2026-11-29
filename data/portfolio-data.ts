@@ -30,6 +30,57 @@ export interface TimelineItem {
 
 export const timelineData: TimelineItem[] = [
   {
+    id: "curioseed-family-hackathon",
+    date: "Nov 2026",
+    title: "Participation in Curioseed's Family Hackathon",
+    richContent: {
+      description:
+        "Halifax's first family hackathon, hosted by CurioSeed at Volta — kids (ages 7–15) as CEOs and parents as interns. My daughter Fiona was CEO and I was the intern. We built \"I cooked this\", a field kit for the imaginary job of Pantry Rescue Chef: inventory what's already in the cupboards, respect household allergens, and turn leftovers into real meals so less food gets wasted. Everything runs in the browser with localStorage (no auth or database), recipe search via Spoonacular with a 1-hour cache and demo fallbacks when quota runs out, plus missions, career levels, streaks, and badges for the pitch.",
+      bullets: [
+        "Allergen profile saved locally and applied to every Spoonacular search, with conflicting ingredients dimmed or blocked",
+        "Pantry inventory of ~160 ingredients across categories, with local filter and chip selection",
+        "Recipe rescue using Spoonacular findByIngredients + informationBulk (6 results per search), plus fallback demo recipes on API failure or quota exhaustion",
+        "Cupboard missions that pick three allergen-safe ingredients (at most one spice/condiment) for a challenge rescue",
+        "Career progress with points, streaks, levels, and badges unlocked by cooking and completing missions",
+      ],
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "shadcn/ui",
+        "Spoonacular API",
+        "localStorage",
+        "pnpm",
+        "Vercel",
+      ],
+      links: [
+        {
+          text: "View Project",
+          url: "https://github.com/threehappypenguins/icookedthis",
+        },
+        {
+          text: "View Website",
+          url: "https://icookedthis.poulinfam.com/",
+        },
+        {
+          text: "Hackathon Site",
+          url: "https://curioseed-ai.com/halifax-family-hackathon.html",
+        },
+        {
+          text: "Event Page",
+          url: "https://luma.com/81gujx6h?tk=z5sywD",
+        },
+      ],
+      images: [
+        {
+          src: "/portfolio/2026-11-28-curioseed-family.jpg",
+          alt: "My daughter Fiona and I at the Halifax Family Hackathon in front of the CurioSeed event slide",
+          caption: "Team Photo — my daughter Fiona (CEO) and I (intern)",
+        },
+      ],
+    },
+  },
+  {
     id: "moodle-plugins",
     date: "Sep 2026 — Present",
     title: "Moodle Plugins",
