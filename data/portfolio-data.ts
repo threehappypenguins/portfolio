@@ -35,7 +35,7 @@ export const timelineData: TimelineItem[] = [
     title: "Participation in Curioseed's Family Hackathon",
     richContent: {
       description:
-        "Halifax's first family hackathon, hosted by CurioSeed at Volta — kids (ages 7–15) as CEOs and parents as interns. My daughter Fiona was CEO and I was the intern. We built \"I cooked this\", a field kit for the imaginary job of Pantry Rescue Chef: inventory what's already in the cupboards, respect household allergens, and turn leftovers into real meals so less food gets wasted. Everything runs in the browser with localStorage (no auth or database), recipe search via Spoonacular with a 1-hour cache and demo fallbacks when quota runs out, plus missions, career levels, streaks, and badges for the pitch.",
+        "Halifax's first family hackathon, hosted by CurioSeed at Volta — kids (ages 7–15) as CEOs and parents as interns. My daughter Fiona was CEO and I was the intern. We built \"I cooked this\", a field kit for the imaginary job of Pantry Rescue Chef: inventory what's already in the cupboards, respect household allergens, and turn those ingredients into real meals so less food gets wasted. Everything runs in the browser with localStorage (no auth or database), recipe search via Spoonacular with a 1-hour cache and demo fallbacks when quota runs out, plus missions, career levels, streaks, and badges for the pitch.",
       bullets: [
         "Allergen profile saved locally and applied to every Spoonacular search, with conflicting ingredients dimmed or blocked",
         "Pantry inventory of ~160 ingredients across categories, with local filter and chip selection",
